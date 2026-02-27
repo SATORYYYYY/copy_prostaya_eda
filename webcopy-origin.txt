@@ -1,0 +1,1820 @@
+Uri: https://api-maps.yandex.ru/2.1/?lang=ru_RU
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\2.1\json.txt
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/about/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\about\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/apple-touch-icon.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\apple-touch-icon.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/components/bitrix/sale.location.selector.search/templates/.default/images/lens.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\components\bitrix\sale.location.selector.search\templates\.default\images\lens.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/components/bitrix/sale.location.selector.search/templates/.default/script.js?162988338311483
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\components\bitrix\sale.location.selector.search\templates\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/components/bitrix/sale.location.selector.search/templates/.default/style.css?16866595596417
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\components\bitrix\sale.location.selector.search\templates\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/components/bitrix/search.title/script.js?16298834549847
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\components\bitrix\search.title\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/css/brainforce.cookies/brainforce.cookies.min.css?16387969891495
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\css\brainforce.cookies\brainforce.cookies.min.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/images/intranet/intranet-mail-popup-arrows.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\images\intranet\intranet-mail-popup-arrows.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/js/brainforce.cookies/jquery.ihavecookies.min.js?16387969895834
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\brainforce.cookies\jquery.ihavecookies.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/intranet/intranet-common.css?168665956266709
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\intranet\intranet-common.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/core.js?1686659750486439
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\core.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/core_date.js?162988337136080
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\core_date.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/core_fx.js?162988337116888
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\core_fx.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/core_window.js?165666996998768
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\core_window.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/css/core_date.css?168665955210481
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\css\core_date.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/calendar-sprite.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\calendar-sprite.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/components/minus.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\components\minus.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/components/plus.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\components\plus.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/controls-sprite.png?1
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\controls-sprite.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/controls-sprite.png?2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\controls-sprite-1.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/menu/checkbox.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\menu\checkbox.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/panel/top-panel-sprite-2.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\panel\top-panel-sprite-2.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/js/main/core/images/popup/upload-waiting.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\core\images\popup\upload-waiting.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/js/main/date/main.date.js?168665966147122
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\date\main.date.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/jquery/jquery-1.12.4.min.js?168665942097163
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\jquery\jquery-1.12.4.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/md5/dist/md5.bundle.js?162988337424719
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\md5\dist\md5.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/pageobject/pageobject.js?1629883372864
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\pageobject\pageobject.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/main/popup/dist/main.popup.bundle.css?168665969429861
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\popup\dist\main.popup.bundle.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/js/main/popup/dist/main.popup.bundle.js?1686659661117166
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\main\popup\dist\main.popup.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/pull/client/pull.client.js?168665977681012
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\pull\client\pull.client.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/pull/protobuf/model.js?162988337570928
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\pull\protobuf\model.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/pull/protobuf/protobuf.js?1629883375274055
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\pull\protobuf\protobuf.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/rest/client/rest.client.js?162988337817414
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\rest\client\rest.client.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/sale/core_ui_autocomplete.js?162988337833053
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\sale\core_ui_autocomplete.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/sale/core_ui_etc.js?162988337810079
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\sale\core_ui_etc.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/sale/core_ui_widget.js?162988337811663
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\sale\core_ui_widget.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/design-tokens/dist/ui.design-tokens.css?168665964724720
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\design-tokens\dist\ui.design-tokens.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/dexie/dist/dexie3.bundle.js?1686659546188902
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\dexie\dist\dexie3.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-bold.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-bold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-bold.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-bold.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-light.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-light.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-light.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-light.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-regular.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-regular.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-regular.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-regular.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-semibold.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-semibold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/opensans-semibold.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\opensans-semibold.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/fonts/opensans/ui.font.opensans.css?16866595462555
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\fonts\opensans\ui.font.opensans.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/vue/devtools/dist/devtools.bundle.js?16298833743215
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\vue\devtools\dist\devtools.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/vue/vue2/dev/dist/vue.bundle.js?1656670013365657
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\vue\vue2\dev\dist\vue.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/ui/vue/vuex/dist/vuex.bundle.js?168665954678546
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\ui\vue\vuex\dist\vuex.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/js/yandex.metrika/script.js?17066843726603
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\js\yandex.metrika\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images/bx-admin-sprite-small-2.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images\bx-admin-sprite-small-2.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images/bx-admin-sprite-small.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images\bx-admin-sprite-small.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images/popup_menu_sprite_2.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images\popup_menu_sprite_2.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images/popup_sprite.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images\popup_sprite.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images/waiter-white.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images\waiter-white.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/images_old/panel/pencil.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\images_old\panel\pencil.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/panel/main/popup.css?168665959022696
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\panel\main\popup.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/copy.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\copy.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/edit.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\edit.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/edit_common.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\edit_common.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/edit_wf.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\edit_wf.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/menu_add.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\menu_add.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/menu_delete.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\menu_delete.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/menu_edit.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\menu_edit.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/menu_templ.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\menu_templ.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/nav_templ.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\nav_templ.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons/parameters.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons\parameters.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons2/copy.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons2\copy.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons2/delcache.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons2\delcache.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons2/edit.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons2\edit.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons2/edit_css.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons2\edit_css.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/components/buttons2/parameters.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\components\buttons2\parameters.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/buttons/delete.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\buttons\delete.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/comp_cache.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\comp_cache.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/create_folder_template.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\create_folder_template.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/create_template.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\create_template.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/delete_file.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\delete_file.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/delete_folder.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\delete_folder.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/edit_html.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\edit_html.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/edit_php.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\edit_php.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/edit_text.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\edit_text.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/file_access.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\file_access.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/file_props.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\file_props.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/folder_access.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\folder_access.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/folder_props.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\folder_props.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/key.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\key.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/new_file.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\new_file.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/new_folder.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\new_folder.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/page_cache.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\page_cache.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/bitrix/themes/.default/public/panel_new/menus/user.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\bitrix\themes\.default\public\panel_new\menus\user.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/catalog/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/bolshie-porcii/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\bolshie-porcii\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/dlya-bolshoy-kompanii/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\dlya-bolshoy-kompanii\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/dopolnitelno/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\dopolnitelno\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/novinki/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\novinki\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/polufabrikaty/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\polufabrikaty\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/blinchiki-s-vetchinoy-i-syrom-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\blinchiki-s-vetchinoy-i-syrom-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/blinchiki-s-yablokami-i-koritsey-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\blinchiki-s-yablokami-i-koritsey-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/desert-napoleon-130g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\desert-napoleon-130g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/desert-shokoladno-molochnaya-devochka-100g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\desert-shokoladno-molochnaya-devochka-100g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/echpochmak-s-kuritsey-100g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\echpochmak-s-kuritsey-100g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/elesh-s-kuritsey-150g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\elesh-s-kuritsey-150g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/imbir-marinovannyy-25g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\imbir-marinovannyy-25g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kartofel-appetitnyy-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kartofel-appetitnyy-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kartofel-appetitnyy-i-file-kurinoe-po-venski-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kartofel-appetitnyy-i-file-kurinoe-po-venski-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kartofelnoe-pyure-i-kotleta-kurinaya-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kartofelnoe-pyure-i-kotleta-kurinaya-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kartofelnoe-pyure-s-sosiskami-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kartofelnoe-pyure-s-sosiskami-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kasha-grechnevaya-i-kotleta-kurinaya-parovaya-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kasha-grechnevaya-i-kotleta-kurinaya-parovaya-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kotlety-kurinye-parovye-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kotlety-kurinye-parovye-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/kotlety-kurinye-rublenye-p-f-400g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\kotlety-kurinye-rublenye-p-f-400g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/krevetki-tempura-110g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\krevetki-tempura-110g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/makarony-otvarnye-i-kurinaya-kotleta-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\makarony-otvarnye-i-kurinaya-kotleta-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/nabor-eklerov-s-syrnym-kremom-100g-2sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\nabor-eklerov-s-syrnym-kremom-100g-2sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/nabor-odnorazovykh-priborov/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\nabor-odnorazovykh-priborov\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/nabor-pirozhnykh-kartoshka-200g-4sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\nabor-pirozhnykh-kartoshka-200g-4sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/pelmeni-domashnie-p-f-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\pelmeni-domashnie-p-f-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/pelmeni-gurman-p-f-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\pelmeni-gurman-p-f-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/pelmeni-sibirskie-p-f-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\pelmeni-sibirskie-p-f-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/penne-s-vetchinoy-i-gribami-200g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\penne-s-vetchinoy-i-gribami-200g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/pirog-s-kuritsey-i-gribami-400g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\pirog-s-kuritsey-i-gribami-400g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/pirog-smetannyy-400g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\pirog-smetannyy-400g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/plov-s-kuritsey-200g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\plov-s-kuritsey-200g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/podkogoli-s-kartofelem-i-syrom-p-f-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\podkogoli-s-kartofelem-i-syrom-p-f-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/podkogoli-s-myasom-p-f-500g-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\podkogoli-s-myasom-p-f-500g-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/poke-filadelfiya-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\poke-filadelfiya-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/poke-s-krevetkami-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\poke-s-krevetkami-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/poke-s-kuritsey-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\poke-s-kuritsey-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/poke-s-lososem-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\poke-s-lososem-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/ris-basmati-s-kuritsey-v-kislo-sladkom-souse-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\ris-basmati-s-kuritsey-v-kislo-sladkom-souse-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-filadelfiya-230g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-filadelfiya-230g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-filadelfiya-layt-s-ogurtsom-210g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-filadelfiya-layt-s-ogurtsom-210g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-kaliforniya-layt-200g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-kaliforniya-layt-200g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-s-lososem-i-ogurtsom-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-s-lososem-i-ogurtsom-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-tempura-dary-morya-260g-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-tempura-dary-morya-260g-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-tempura-s-kuritsey-i-bekonom-245g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-tempura-s-kuritsey-i-bekonom-245g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-tempura-tsezar-260g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-tempura-tsezar-260g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-zapechennyy-s-kuritsey-240g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-zapechennyy-s-kuritsey-240g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-zapechennyy-s-kuritsey-i-bekonom-260g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-zapechennyy-s-kuritsey-i-bekonom-260g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/roll-zapechennyy-s-lososem-i-motsarelloy-240g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\roll-zapechennyy-s-lososem-i-motsarelloy-240g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/rulet-merengovyy-mindalnyy-s-syrnym-kremom-i-yagodami-600g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\rulet-merengovyy-mindalnyy-s-syrnym-kremom-i-yagodami-600g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-khrustyashchiy-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-khrustyashchiy-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-krabovyy-soblazn-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-krabovyy-soblazn-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-olive-s-kolbasoy-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-olive-s-kolbasoy-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-seld-pod-shuboy-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-seld-pod-shuboy-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-seld-pod-shuboy-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-seld-pod-shuboy-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-stolichnyy-s-kuritsey-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-stolichnyy-s-kuritsey-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-stolichnyy-s-kuritsey-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-stolichnyy-s-kuritsey-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-tsezar-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-tsezar-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/salat-tsezar-360g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\salat-tsezar-360g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sendvich-roll-s-lososem-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sendvich-roll-s-lososem-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sendvich-tsezar-180g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sendvich-tsezar-180g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-3-rolla-695g-24-sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-3-rolla-695g-24-sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-5-rollov-1065g-40-sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-5-rollov-1065g-40-sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-bolshoy-1335g-48sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-bolshoy-1335g-48sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-khit-2-470g-16sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-khit-2-470g-16sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-khit-3-725g-24sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-khit-3-725g-24sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-na-zakusku-490g-12-sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-na-zakusku-490g-12-sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/set-tempura-715g-24sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\set-tempura-715g-24sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/shrimp-roll-240g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\shrimp-roll-240g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sous-orekhovyy-30g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sous-orekhovyy-30g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sup-lapsha-domashnyaya-s-kuritsey-1000g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sup-lapsha-domashnyaya-s-kuritsey-1000g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sup-lapsha-domashnyaya-s-kuritsey-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sup-lapsha-domashnyaya-s-kuritsey-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sup-syrnyy-s-frikadelkami-250g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sup-syrnyy-s-frikadelkami-250g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sushi-roll-s-lososem-tempura-220g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sushi-roll-s-lososem-tempura-220g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/sushi-roll-tsezar-tempura-220g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\sushi-roll-tsezar-tempura-220g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/svechi-dlya-torta-s-podstavkami-5sm-20sht/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\svechi-dlya-torta-s-podstavkami-5sm-20sht\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/syrniki-tvorozhnye-120g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\syrniki-tvorozhnye-120g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/syrniki-tvorozhnye-p-f-500g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\syrniki-tvorozhnye-p-f-500g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-bananovyy-kranch-1000g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-bananovyy-kranch-1000g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-klubnika-plombir-700g-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-klubnika-plombir-700g-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-molochnaya-devochka-1-72kg-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-molochnaya-devochka-1-72kg-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-molochnaya-devochka-750g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-molochnaya-devochka-750g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-morkovnyy-s-karamelyu-900g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-morkovnyy-s-karamelyu-900g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-shokoladno-molochnaya-devochka-1-72kg-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-shokoladno-molochnaya-devochka-1-72kg-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-shokoladno-molochnaya-devochka-750g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-shokoladno-molochnaya-devochka-750g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/tort-smetanno-medovyy-900g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\tort-smetanno-medovyy-900g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/vasabi-5g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\vasabi-5g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/vinegret-ovoshchnoy-180g-/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\vinegret-ovoshchnoy-180g-\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/product/zapekanka-tvorozhnaya-s-vishney-130g/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\product\zapekanka-tvorozhnaya-s-vishney-130g\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/goryachie-rolly/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\goryachie-rolly\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/klassicheskie-rolly/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\klassicheskie-rolly\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/rolly-filadelfiya/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\rolly-filadelfiya\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/rolly-s-krevetkami/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\rolly-s-krevetkami\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/rolly-s-kuritsey/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\rolly-s-kuritsey\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/rolly-s-ryboy/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\rolly-s-ryboy\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/rolly/sety/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\rolly\sety\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/salaty/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\salaty\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/search/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\search\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/supy-i-osnovnye-blyuda/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\supy-i-osnovnye-blyuda\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/torty/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\torty\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/vypechka-i-fast-food/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\vypechka-i-fast-food\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/zakaznye-torty/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\zakaznye-torty\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/catalog/zavtraki/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\catalog\zavtraki\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/contacts/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\contacts\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/delivery/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\delivery\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/favicon-16x16.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\favicon-16x16.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/favicon-32x32.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\favicon-32x32.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/favicon.ico
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\favicon.ico
+Content Type: image/x-icon
+
+Uri: https://prostayaeda.ru/favicon.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\favicon.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/legal-info/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/advertising/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\advertising\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/bonus-programm/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\bonus-programm\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/kodex-etiki-i-povedeniya-ooo-prostaya-eda/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\kodex-etiki-i-povedeniya-ooo-prostaya-eda\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/onigiri_ruls/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\onigiri_ruls\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/order/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\order\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-aktsiy/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-aktsiy\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-podarochnykh-kart-v-kafe-i-km.php
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-podarochnykh-kart-v-kafe-i-km.php.html
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-provedeniya-aktsii-prostaya-vygoda.php
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-provedeniya-aktsii-prostaya-vygoda.php.html
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-provedeniya-aktsii-skidka-na-pervyy-zakaz.php
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-provedeniya-aktsii-skidka-na-pervyy-zakaz.php.html
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-provedeniya-aktsii-superkombo.php
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-provedeniya-aktsii-superkombo.php.html
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/pravila-provedeniya-aktsii-vkusnoe-utro.php
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\pravila-provedeniya-aktsii-vkusnoe-utro.php.html
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/registration/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\registration\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/terms-of-use/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\terms-of-use\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/legal-info/trev_roz/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\legal-info\trev_roz\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/local/components/citrus/admin.panel/templates/.default/script.js?16298870651453
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\components\citrus\admin.panel\templates\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/components/citrus/admin.panel/templates/.default/style.css?1629887065786
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\components\citrus\admin.panel\templates\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/components/citrus/catalog.section.ajax/templates/.default/script.js?16929786643349
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\components\citrus\catalog.section.ajax\templates\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/components/citrus/catalog.smart.filter/templates/.default/script.js?16298870651592
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\components\citrus\catalog.smart.filter\templates\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/components/citrus/catalog.smart.filter/templates/.default/style.css?162988706530
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\components\citrus\catalog.smart.filter\templates\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/bower_components/citrus-validator/dist/js/jquery.citrusValidator.js?165242230846258
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\bower_components\citrus-validator\dist\js\jquery.citrusValidator.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/bower_components/citrus-validator/dist/js/lang/ru.js?16524223081570
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\bower_components\citrus-validator\dist\js\lang\ru.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/citrus/map/jquery.citrusObjectsMap.css?16523585001736
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\citrus\map\jquery.citrusObjectsMap.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/citrus/map/jquery.citrusObjectsMap.js?16523585009239
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\citrus\map\jquery.citrusObjectsMap.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/citrus/map/loading.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\citrus\map\loading.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/local/js/citrus.core/plugins/ymaps-touch-scroll-master/dist/ymaps-touch-scroll.js?16523585018008
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus.core\plugins\ymaps-touch-scroll-master\dist\ymaps-touch-scroll.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/plugins/magnific/dist/main.bundle.css?16406834387211
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\plugins\magnific\dist\main.bundle.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus/plugins/magnific/dist/main.bundle.js?16976384971818
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\plugins\magnific\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/plugins/magnific/plugins/magnific-popup/dist/jquery.magnific-popup.min.js?164068343820216
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\plugins\magnific\plugins\magnific-popup\dist\jquery.magnific-popup.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/plugins/magnific/plugins/underscore/underscore-min.js?164068343819530
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\plugins\magnific\plugins\underscore\underscore-min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/plugins/request/dist/main.bundle.js?16298870661973
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\plugins\request\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/basket/items/dist/main.bundle.js?16976384978296
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\basket\items\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/component/init/dist/main.bundle.js?16303398192223
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\component\init\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/datepick/dist/main.bundle.css?170540140823160
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\datepick\dist\main.bundle.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/datepick/dist/main.bundle.js?170540140860513
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\datepick\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/dialog/dist/main.bundle.css?16303398195815
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\dialog\dist\main.bundle.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/dialog/dist/main.bundle.js?169763849722069
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\dialog\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/directive/v-phone-mask/dist/main.bundle.js?16866661242186
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\directive\v-phone-mask\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/form-mixin/dist/main.bundle.js?16577210378211
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\form-mixin\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/metrika/dist/metrika.bundle.js?164068343877848
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\metrika\dist\metrika.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/mixin/bullets/dist/main.bundle.js?16298870661021
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\mixin\bullets\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/mixin/format/dist/main.bundle.js?1629887066644
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\mixin\format\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/order/location/dist/main.bundle.js?170299109516426
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\order\location\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/pagination/dist/main.bundle.js?16298870668948
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\pagination\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/product/basket-button/dist/main.bundle.js?170540140822134
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\product\basket-button\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/product/item/dist/main.bundle.js?16976384974064
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\product\item\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/system-auth/confirmation/dist/main.bundle.js?163033981915061
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\system-auth\confirmation\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/vue-form/fields/dist/main.bundle.js?1657721037152282
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\vue-form\fields\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/vue-form/message/dist/main.bundle.js?16298870661337
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\vue-form\message\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/vue-select/dist/main.bundle.css?16298870665955
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\vue-select\dist\main.bundle.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/js/citrus/vue/vue-select/dist/main.bundle.js?164068343829385
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vue\vue-select\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vuex/basket/dist/main.bundle.js?17054014086044
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vuex\basket\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/js/citrus/vuex/store/dist/main.bundle.js?1629887066246
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\js\citrus\vuex\store\dist\main.bundle.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/components.min.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\components.min.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/main.min.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\main.min.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/burgerMenu.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\burgerMenu.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/catalog.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\catalog.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/detail.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\detail.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/lk.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\lk.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/mainAbout.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\mainAbout.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/mainCatalogMenu.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\mainCatalogMenu.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/mainNew.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\mainNew.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/mainSlider.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\mainSlider.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/noPage.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\noPage.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/recommend.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\recommend.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/review.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\review.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/css/pages/searchPage.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\css\pages\searchPage.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobat.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobat.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobat.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobat.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobat.woff2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobat.woff2
+Content Type: font/woff2
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatbold.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatbold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatbold.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatbold.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatbold.woff2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatbold.woff2
+Content Type: font/woff2
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatsemibold.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatsemibold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatsemibold.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatsemibold.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Akrobat/Akrobatsemibold.woff2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Akrobat\Akrobatsemibold.woff2
+Content Type: font/woff2
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Icons/icomoon.eot?3flslg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Icons\icomoon.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Icons/icomoon.svg?3flslg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Icons\icomoon.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Icons/icomoon.ttf?3flslg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Icons\icomoon.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Icons/icomoon.woff?3flslg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Icons\icomoon.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Matias/Matias.ttf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Matias\Matias.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Matias/Matias.woff
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Matias\Matias.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Matias/Matias.woff2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Matias\Matias.woff2
+Content Type: font/woff2
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Sunday/Sunday.otf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Sunday\Sunday.otf
+Content Type: application/x-font-opentype
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/fonts/Sunday/Sunday.woff2
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\fonts\Sunday\Sunday.woff2
+Content Type: font/woff2
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/icons/sprite.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\icons\sprite.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/bgElements/flower.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\bgElements\flower.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/bgElements/green-branch.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\bgElements\green-branch.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/bgElements/lief.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\bgElements\lief.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/bgElements/yellow-flower.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\bgElements\yellow-flower.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/branch.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\branch.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/decor_branch.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\decor_branch.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/decor_circle.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\decor_circle.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_combo.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_combo.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_day.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_day.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_family.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_family.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_meatless.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_meatless.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_new.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_new.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_newYear.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_newYear.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_preOrder.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_preOrder.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_sale.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_sale.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_two.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_two.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/label/label_week.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\label\label_week.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/no_img.webp
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\no_img.webp
+Content Type: image/webp
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/walking_bird.webp
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\walking_bird.webp
+Content Type: image/webp
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/img/walking_bird_on_the_road.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\img\walking_bird_on_the_road.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/js/main.min.js
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\js\main.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/app/assets/dist/svg/bacgraund-img-basket.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\app\assets\dist\svg\bacgraund-img-basket.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/css/cui/cui-fgrid.css?162988706629338
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\css\cui\cui-fgrid.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/css/cui/cui-form.css?162988706619981
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\css\cui\cui-form.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/js/jquery.cookie.js?16406834383121
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\js\jquery.cookie.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/js/main.js?16298870662662
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\js\main.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/headerScroll.js?16298870662881
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\headerScroll.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/jquery-ui.min.js?1629887066253677
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\jquery-ui.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/css/lightgallery.css?169079270725614
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\css\lightgallery.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/fonts/lg.svg?22t19m
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\fonts\lg.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/fonts/lg.ttf?22t19m
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\fonts\lg.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/fonts/lg.woff?22t19m
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\fonts\lg.woff
+Content Type: font/woff
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/images/loading.gif
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\images\loading.gif
+Content Type: image/gif
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/images/vimeo-play.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\images\vimeo-play.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/images/youtube-play.png
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\images\youtube-play.png
+Content Type: image/png
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/lightgallery.min.js?169079270725004
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\lightgallery.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/plugins/thumbnail/lg-thumbnail.min.js?16907927079233
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\plugins\thumbnail\lg-thumbnail.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/lightgallery/plugins/video/lg-video.min.js?16907927077310
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\lightgallery\plugins\video\lg-video.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/magnific-popup/magnific-popup.css?16298870666951
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\magnific-popup\magnific-popup.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/magnific-popup/magnific-popup.js?162988706641730
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\magnific-popup\magnific-popup.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/swiper/swiper.css?162988706622256
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\swiper\swiper.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/application/plugins/swiper/swiper.js?1629887066274063
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\application\plugins\swiper\swiper.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/breadcrumb/.default/style.css?1629887066948
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\breadcrumb\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog.section.list/menu_sections_slider/script.js?1629887066579
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog.section.list\menu_sections_slider\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog.section.list/menu_sections_slider/style.css?1629887066149
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog.section.list\menu_sections_slider\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog.section/related.slider/script.js?16298870661094
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog.section\related.slider\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog.section/swiper/script.js?16976384972031
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog.section\swiper\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog.section/swiper/style.css?1629887066181
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog.section\swiper\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog/.default/bitrix/catalog.element/menu.element/script.js?16976384972172
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog\.default\bitrix\catalog.element\menu.element\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog/.default/bitrix/catalog.element/menu.element/style.css?169297847532
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog\.default\bitrix\catalog.element\menu.element\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/catalog/.default/citrus.core/sort/catalog/script.js?1629887066719
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\catalog\.default\citrus.core\sort\catalog\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/menu/contacts/style.css?1629887066318
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\menu\contacts\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/news.list/main_slider/script.js?1686666124670
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\news.list\main_slider\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/news.list/stock/script.js?16298870661188
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\news.list\stock\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/sale.basket.basket.line/header/script.js?17240496873682
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\sale.basket.basket.line\header\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/sale.order.ajax/.default/script.js?172725539243671
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\sale.order.ajax\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/sale.order.ajax/.default/style.css?1722849243645
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\sale.order.ajax\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/search.title/header/script.js?16976384972092
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\search.title\header\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/system.auth.authorize/.default/script.js?16303398192293
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\system.auth.authorize\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/system.auth.registration/.default/script.js?16524223087432
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\system.auth.registration\.default\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/bitrix/system.auth.registration/.default/style.css?1710943877724
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\bitrix\system.auth.registration\.default\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/iblock.element.ajax/product_review/script.js?164068343849645
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\iblock.element.ajax\product_review\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/iblock.element.ajax/product_review/style.css?1629887066120
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\iblock.element.ajax\product_review\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/orm.list/about_photo_gallery/script.js?1690792707653
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\orm.list\about_photo_gallery\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/orm.list/about_photo_gallery/style.css?1686666124525
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\orm.list\about_photo_gallery\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/orm.list/achievements/style.css?168666612444
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\orm.list\achievements\style.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/components/citrus/orm.list/video_gallery/script.js?1690792707725
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\components\citrus\orm.list\video_gallery\script.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/js/axios/dist/axios.min.js?162988706613696
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\js\axios\dist\axios.min.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/js/v-mask/dist/v-mask.js?162988706613896
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\js\v-mask\dist\v-mask.js
+Content Type: application/javascript
+
+Uri: https://prostayaeda.ru/local/templates/redesign/styles.css?17113714562999
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\styles.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/local/templates/redesign/template_styles.css?1747315224900
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\local\templates\redesign\template_styles.css
+Content Type: text/css
+
+Uri: https://prostayaeda.ru/login/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\login\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/login/?register=yes
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\login\index-1.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/map/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\map\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/order/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\order\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/safari-pinned-tab.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\safari-pinned-tab.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/site.webmanifest
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\site.webmanifest
+Content Type: 
+
+Uri: https://prostayaeda.ru/stocks/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\stocks\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/stocks/schastlivye-chasy/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\stocks\schastlivye-chasy\index.htm
+Content Type: text/html
+
+Uri: https://prostayaeda.ru/upload/Перечень_инс_инф_ООО_Простая_еда.docx
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\Перечень_инс_инф_ООО_Простая_еда.docx
+Content Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+
+Uri: https://prostayaeda.ru/upload/Политика в области охраны труда и промышленной безопасности (1).docx
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\Политика в области охраны труда и промышленной безопасности (1).docx
+Content Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+
+Uri: https://prostayaeda.ru/upload/citrus.sitesettings/admin/settings/c03/atr109cjq6swe1c6b4pj9vbgwf8ewczp/logo.svg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\citrus.sitesettings\admin\settings\c03\atr109cjq6swe1c6b4pj9vbgwf8ewczp\logo.svg
+Content Type: image/svg+xml
+
+Uri: https://prostayaeda.ru/upload/iblock/00a/vb34d287h2tzz21jk16zd9mynj4noiu8/480-_38_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\00a\vb34d287h2tzz21jk16zd9mynj4noiu8\480-_38_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/040/bbpusvvhmhhslpstbxur0ova3fmxmeye/banner-desert-v-podarok-360.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\040\bbpusvvhmhhslpstbxur0ova3fmxmeye\banner-desert-v-podarok-360.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/04d/na5geo3eyhed5149uorbbscdx01za0jv/768rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\04d\na5geo3eyhed5149uorbbscdx01za0jv\768rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/063/6qegfh59s82k23xsz4z6kzghqmu58v7w/schastlivye-chasy-768.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\063\6qegfh59s82k23xsz4z6kzghqmu58v7w\schastlivye-chasy-768.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/071/fijh2f9f4taqyfjsgmmwklt8vqc3g53k/schastlivye-chasy-1440.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\071\fijh2f9f4taqyfjsgmmwklt8vqc3g53k\schastlivye-chasy-1440.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/07c/wt993yik1d2ywnniqwnztimo4bw1qb0n/banner-desert-v-podarok-320.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\07c\wt993yik1d2ywnniqwnztimo4bw1qb0n\banner-desert-v-podarok-320.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/10b/jbdme8igzs6my5tw53pu33ytl9ooij83/320rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\10b\jbdme8igzs6my5tw53pu33ytl9ooij83\320rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/10b/vr6f8571gj7m71gdnlvxk9sao3r2waxe/banner-desert-v-podarok-1440.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\10b\vr6f8571gj7m71gdnlvxk9sao3r2waxe\banner-desert-v-podarok-1440.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/154/a63bugjs6l8jm5fvee587b06w0lji2h6/schastlivye-chasy-480.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\154\a63bugjs6l8jm5fvee587b06w0lji2h6\schastlivye-chasy-480.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/183/q6jotasbsicsy041tzgwceqct5gj1b2x/1366kh625.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\183\q6jotasbsicsy041tzgwceqct5gj1b2x\1366kh625.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/1cb/ecmar2f2nxsotrrtcpjw48976eo54hn0/schastlivye-chasy-360.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\1cb\ecmar2f2nxsotrrtcpjw48976eo54hn0\schastlivye-chasy-360.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/237/q3763j82brtsgbu31y7hy27gg07mo2at/banner-desert-v-podarok-1024.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\237\q3763j82brtsgbu31y7hy27gg07mo2at\banner-desert-v-podarok-1024.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/23f/m8nmc112il8cly0bqax20gh2w7vqa9h6/1920rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\23f\m8nmc112il8cly0bqax20gh2w7vqa9h6\1920rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/24f/ex7vg4uhj3t9ao4hxrdtqv1xogvxdcfi/768-_38_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\24f\ex7vg4uhj3t9ao4hxrdtqv1xogvxdcfi\768-_38_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/268/4h1hdv6ctuo4ma0panhyc0ffmax1md6a/Dostavka-1600.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\268\4h1hdv6ctuo4ma0panhyc0ffmax1md6a\Dostavka-1600.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/2a8/ctifyqq9eq00ztk6uld0puz6f2rbj80q/schastlivye-chasy-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\2a8\ctifyqq9eq00ztk6uld0puz6f2rbj80q\schastlivye-chasy-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/2c9/4qjbwv8xygayin7ybngrk2kevk6u1dmu/1920rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\2c9\4qjbwv8xygayin7ybngrk2kevk6u1dmu\1920rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/2d3/8azftre52mih4lp5wnlia9u1w2ugoypi/banner-desert-v-podarok-768.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\2d3\8azftre52mih4lp5wnlia9u1w2ugoypi\banner-desert-v-podarok-768.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/2f8/v09epbqykys2kzk3fx1gcxutnhx5yzlo/480rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\2f8\v09epbqykys2kzk3fx1gcxutnhx5yzlo\480rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/329/50i4bwxlwscdeni2nt0wdldacr117r57/bolshie-torty-na-zakaz-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\329\50i4bwxlwscdeni2nt0wdldacr117r57\bolshie-torty-na-zakaz-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/3e3/4672ehi43rbfbjdimrt0u6z0mf3v6nsc/1920-_40_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\3e3\4672ehi43rbfbjdimrt0u6z0mf3v6nsc\1920-_40_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/424/ayu165hqdm5adeaku80xksfkis66ue0e/Dostavka-768.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\424\ayu165hqdm5adeaku80xksfkis66ue0e\Dostavka-768.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/437/t5wthtbm6lfvj6wkepq27w6ow9xdgbv3/1600kh628.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\437\t5wthtbm6lfvj6wkepq27w6ow9xdgbv3\1600kh628.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/4cf/v197ao16k6snaf1yilic1w5ym62a8g92/bolshie-torty-na-zakaz-320.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\4cf\v197ao16k6snaf1yilic1w5ym62a8g92\bolshie-torty-na-zakaz-320.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/51f/hxv2cuzzhybvg5hw0tfj8nn39r4ux3rb/schastlivye-chasy-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\51f\hxv2cuzzhybvg5hw0tfj8nn39r4ux3rb\schastlivye-chasy-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/527/kqzzadl9l8dwygus6s0ugtl4kdlwtuhn/banner-desert-v-podarok-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\527\kqzzadl9l8dwygus6s0ugtl4kdlwtuhn\banner-desert-v-podarok-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/542/k0hxfegpjyqjogzqwigfysqgai0bk8a3/320-_37_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\542\k0hxfegpjyqjogzqwigfysqgai0bk8a3\320-_37_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/5e4/i9ye5sjmwcrhz69wx96s2l6m3vhn8v6j/schastlivye-chasy-1366.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\5e4\i9ye5sjmwcrhz69wx96s2l6m3vhn8v6j\schastlivye-chasy-1366.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/652/r22p7wv5okvglglbkdtrh9fh4xzlol2t/Dostavka-1280.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\652\r22p7wv5okvglglbkdtrh9fh4xzlol2t\Dostavka-1280.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/67e/pb2blre6vj92m1pgls6dcg9n8hn8cdxe/banner-desert-v-podarok-480.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\67e\pb2blre6vj92m1pgls6dcg9n8hn8cdxe\banner-desert-v-podarok-480.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/6d9/5m6apvbzrr7pzapt85s5t719ajh1x9q4/bolshie-torty-na-zakaz-360.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\6d9\5m6apvbzrr7pzapt85s5t719ajh1x9q4\bolshie-torty-na-zakaz-360.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/700/lks97cbnk2uy1pnbnbir23nqrgztutnv/Dostavka-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\700\lks97cbnk2uy1pnbnbir23nqrgztutnv\Dostavka-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/725/9406j3kdkxl482952r6bjovwpbnsj6mf/banner-desert-v-podarok-1366.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\725\9406j3kdkxl482952r6bjovwpbnsj6mf\banner-desert-v-podarok-1366.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/729/8d3cplqx5jkjii2byvg85k5tv0fa773x/Dostavka-1366.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\729\8d3cplqx5jkjii2byvg85k5tv0fa773x\Dostavka-1366.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/732/b800ndiywbn2g07x2wrqic28jje38pjm/banner-desert-v-podarok-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\732\b800ndiywbn2g07x2wrqic28jje38pjm\banner-desert-v-podarok-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/738/s2033q2oz8n6vqtdf3tyzbd9thngoovt/360rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\738\s2033q2oz8n6vqtdf3tyzbd9thngoovt\360rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/759/gq407eyh8irzdtz654j5yzdl3i8f9ab2/banner-desert-v-podarok-1280.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\759\gq407eyh8irzdtz654j5yzdl3i8f9ab2\banner-desert-v-podarok-1280.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/78a/cw92y7f47o6cv712l6vc13ugj8ynva3w/Dostavka-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\78a\cw92y7f47o6cv712l6vc13ugj8ynva3w\Dostavka-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/7af/kbr63blxal8n0rhpdk43mpycr29d752r/Dostavka-1024.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\7af\kbr63blxal8n0rhpdk43mpycr29d752r\Dostavka-1024.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/806/plvse2jgru294duj8lqx66zk6figcja9/bolshie-torty-na-zakaz-1280.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\806\plvse2jgru294duj8lqx66zk6figcja9\bolshie-torty-na-zakaz-1280.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/818/oes6qbxkl1cwxiu4j84ed6mnxtuded8r/bolshie-torty-na-zakaz-768.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\818\oes6qbxkl1cwxiu4j84ed6mnxtuded8r\bolshie-torty-na-zakaz-768.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/8d9/fls6jpd5is9byqjk7efdadrgae7gulxh/bolshie-torty-na-zakaz-1440.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\8d9\fls6jpd5is9byqjk7efdadrgae7gulxh\bolshie-torty-na-zakaz-1440.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/978/77c2qmy7m37iczm4sp2tkyucbr95tcne/bolshie-torty-na-zakaz-1920.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\978\77c2qmy7m37iczm4sp2tkyucbr95tcne\bolshie-torty-na-zakaz-1920.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/984/4ivt5q0a2rim4q7we98nm9sg33bdbsuz/schastlivye-chasy-1600.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\984\4ivt5q0a2rim4q7we98nm9sg33bdbsuz\schastlivye-chasy-1600.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/9ef/x711wxt82pajbvlnfbvkzstrd8wqzon8/banner-desert-v-podarok-1600.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\9ef\x711wxt82pajbvlnfbvkzstrd8wqzon8\banner-desert-v-podarok-1600.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/a04/9x04buwo6eviettkr1ans6t7p7wwpxmv/Dostavka-1440.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\a04\9x04buwo6eviettkr1ans6t7p7wwpxmv\Dostavka-1440.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/b33/peo6p1w5f8rpbqz2borik3600npah0bf/Dostavka-320.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\b33\peo6p1w5f8rpbqz2borik3600npah0bf\Dostavka-320.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/b9f/zozw1oenzev9eu0r42acri12x5gyuys1/360-_38_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\b9f\zozw1oenzev9eu0r42acri12x5gyuys1\360-_38_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/bb5/n2smla5v340xgq8sina736l6v9z43jmp/1440-_37_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\bb5\n2smla5v340xgq8sina736l6v9z43jmp\1440-_37_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/c6a/hzva0guq6is3o36e81l20ej6kfgxppua/schastlivye-chasy-1024.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\c6a\hzva0guq6is3o36e81l20ej6kfgxppua\schastlivye-chasy-1024.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/c6c/bydelmauihketmll4u03zrm8g8fzypdg/1600-_37_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\c6c\bydelmauihketmll4u03zrm8g8fzypdg\1600-_37_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/c84/mpw8t4d64d0t4rlmzdotqwhuwws5vluj/1440kh635.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\c84\mpw8t4d64d0t4rlmzdotqwhuwws5vluj\1440kh635.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/c9a/xg52rcs0n3jpni6t3sjx5jai8lsv0lor/1024-_42_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\c9a\xg52rcs0n3jpni6t3sjx5jai8lsv0lor\1024-_42_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/d44/strrj6lsgoakasboc6fyrcormyxbwxr6/1920-_40_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\d44\strrj6lsgoakasboc6fyrcormyxbwxr6\1920-_40_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/d5a/ca7g35cy8l5d3qjyjxi35a8j2xuk8sa7/bolshie-torty-na-zakaz-1024.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\d5a\ca7g35cy8l5d3qjyjxi35a8j2xuk8sa7\bolshie-torty-na-zakaz-1024.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/e42/exwnogcwp9odzttnt1jxg6q05gw2e6jj/1280kh637.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\e42\exwnogcwp9odzttnt1jxg6q05gw2e6jj\1280kh637.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/e5b/fx0hgtylk63m7i1uermzrobnje26r8l7/1366-_37_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\e5b\fx0hgtylk63m7i1uermzrobnje26r8l7\1366-_37_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/ed1/bo2gim17zuk9qkblvv8yp0oxisld6r97/Dostavka-480.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\ed1\bo2gim17zuk9qkblvv8yp0oxisld6r97\Dostavka-480.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/ee8/fjmp7nnlw0ayjmb79f0hw3nxkpymq8ea/1024rkh.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\ee8\fjmp7nnlw0ayjmb79f0hw3nxkpymq8ea\1024rkh.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/f2b/9pibfq7j12c3q21mvsvu4ar7snwgcrwf/schastlivye-chasy-1280.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\f2b\9pibfq7j12c3q21mvsvu4ar7snwgcrwf\schastlivye-chasy-1280.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/f33/huei1j8sjk8w7b5inm9ne0l0yrmeuo0x/bolshie-torty-na-zakaz-1366.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\f33\huei1j8sjk8w7b5inm9ne0l0yrmeuo0x\bolshie-torty-na-zakaz-1366.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/f91/99i6meaz0f55ii8807ac9zdhcosqeaf0/bolshie-torty-na-zakaz-1600.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\f91\99i6meaz0f55ii8807ac9zdhcosqeaf0\bolshie-torty-na-zakaz-1600.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/faa/8xmbkxp74kd2vvfnxuh10smb9utms9cn/1280-_46_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\faa\8xmbkxp74kd2vvfnxuh10smb9utms9cn\1280-_46_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/fc9/emei32ecc7ytwvkfqfn8vv5vlou735pn/bolshie-torty-na-zakaz-480.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\fc9\emei32ecc7ytwvkfqfn8vv5vlou735pn\bolshie-torty-na-zakaz-480.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/fde/u5t18xmzt1my9luknp1iq7d8isvp298v/Dostavka-360.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\fde\u5t18xmzt1my9luknp1iq7d8isvp298v\Dostavka-360.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/iblock/ffc/b18j42i42epkgrujc6y9aploicbqo25s/schastlivye-chasy-320.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\iblock\ffc\b18j42i42epkgrujc6y9aploicbqo25s\schastlivye-chasy-320.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/medialibrary/b75/knah985nkogugw4z3oqtixfp1wb54zui/1-anketa-oktyabr-2025.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\medialibrary\b75\knah985nkogugw4z3oqtixfp1wb54zui\1-anketa-oktyabr-2025.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/0f5/dvnnkj768kx61um9i0eddr2nd6qy7f6k/1000_600_1/IMG_0997-_1_-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\0f5\dvnnkj768kx61um9i0eddr2nd6qy7f6k\1000_600_1\IMG_0997-_1_-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/120/knnknjf24e4d51zjpzusqpwom4wzicu5/1000_600_1/IMG_2997-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\120\knnknjf24e4d51zjpzusqpwom4wzicu5\1000_600_1\IMG_2997-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/313/g3gksq9gvaoq70hgo6o24zby735d8s9l/1000_600_1/IMG_8699-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\313\g3gksq9gvaoq70hgo6o24zby735d8s9l\1000_600_1\IMG_8699-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/731/c49o44m0mn8a1iogzpxaduy8vppxudg7/1000_600_1/IMG_0698-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\731\c49o44m0mn8a1iogzpxaduy8vppxudg7\1000_600_1\IMG_0698-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/768/yf14jwzz60z1mhmib4orcyglhu4smnii/1000_600_1/IMG_0661-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\768\yf14jwzz60z1mhmib4orcyglhu4smnii\1000_600_1\IMG_0661-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/90f/i9v9ciw4kmjgnc0mtb09eubewc9l2ppj/1000_600_1/IMG_9874-_1_-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\90f\i9v9ciw4kmjgnc0mtb09eubewc9l2ppj\1000_600_1\IMG_9874-_1_-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/a32/5m8ssss5s4j60198oo6yynm918zsflwi/1000_600_1/IMG_0964-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\a32\5m8ssss5s4j60198oo6yynm918zsflwi\1000_600_1\IMG_0964-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/b22/h5yu04sqxvwdp4h6fpd8z6m9dkkt6wn6/1000_600_1/IMG_4882-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\b22\h5yu04sqxvwdp4h6fpd8z6m9dkkt6wn6\1000_600_1\IMG_4882-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/c9d/yfld9gc6zpcfezctn3ydz1wj3g0zwekv/1000_600_1/IMG_7593_-_52_-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\c9d\yfld9gc6zpcfezctn3ydz1wj3g0zwekv\1000_600_1\IMG_7593_-_52_-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/cf4/epyoh3vr09ccmy3tp03owi3a33h3gfc7/1000_600_1/IMG_0668-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\cf4\epyoh3vr09ccmy3tp03owi3a33h3gfc7\1000_600_1\IMG_0668-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/ea3/ube44fykp7mvsnvdir8991nixwcebog4/1000_600_1/IMG_5125-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\ea3\ube44fykp7mvsnvdir8991nixwcebog4\1000_600_1\IMG_5125-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/eb9/tps8ar8p6zrgouvmmh3s2qk7lpvvkj2g/1000_600_1/IMG_0950-_1_.jpg
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\eb9\tps8ar8p6zrgouvmmh3s2qk7lpvvkj2g\1000_600_1\IMG_0950-_1_.jpg
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/upload/resize_cache/uf/ebb/8fwf0uoh5nahwn0qq0oeffkkv7qrz6o8/1000_600_1/IMG_4973-_1_.JPG
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\upload\resize_cache\uf\ebb\8fwf0uoh5nahwn0qq0oeffkkv7qrz6o8\1000_600_1\IMG_4973-_1_.JPG
+Content Type: image/jpeg
+
+Uri: https://prostayaeda.ru/vacancies/
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\vacancies\index.htm
+Content Type: text/html
+
+Uri: https://st.timeweb.com/cloud-static/legal-info/personal-data-policy.pdf
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\cloud-static\legal-info\personal-data-policy.pdf
+Content Type: application/pdf
+
+Uri: https://unpkg.com/swiper@12.1.2/swiper-bundle.min.css
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\swiper@12.1.2\swiper-bundle.min.css
+Content Type: text/css
+
+Uri: https://unpkg.com/swiper@12.1.2/swiper-bundle.min.js
+File Name: C:\zakaz\copy_prostoya_eda\prostayaeda.ru\swiper@12.1.2\swiper-bundle.min.js
+Content Type: text/javascript
+

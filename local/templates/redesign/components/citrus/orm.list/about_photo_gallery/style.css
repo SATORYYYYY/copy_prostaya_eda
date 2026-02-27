@@ -1,0 +1,33 @@
+.b-photoGallery {
+    padding-left: 100px;
+    padding-right: 100px;
+    position: relative;
+}
+
+.b-photoGallery__slider {
+    height: 260px;
+}
+
+
+@media (max-width: 1024px) {
+    .b-photoGallery {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .b-photoGallery {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+    .b-photoGallery__slider {
+        height: 148px;
+    }
+}
+
+@media (max-width: 560px) {
+    .b-photoGallery__slider {
+        height: 186px;
+    }
+}

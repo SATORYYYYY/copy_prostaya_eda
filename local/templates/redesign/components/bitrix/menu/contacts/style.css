@@ -1,0 +1,25 @@
+ul.menu_footer_list {
+	display: flex;
+}
+
+li.menu-footer_item {
+	margin-right: 100px;
+}
+
+li.menu-footer_item:first-child {
+	margin-left: 100px;
+}
+
+.desktop-info.developer {
+	margin-left: auto;
+}
+
+@media (max-width: 768px) {
+	.desktop-info {
+		display: none;
+	}
+
+	li.menu-footer_item:first-child {
+		margin-left: 0;
+	}
+}

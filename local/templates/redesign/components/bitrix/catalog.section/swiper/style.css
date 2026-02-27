@@ -1,0 +1,12 @@
+@media all {
+	.section_swiper_wr {
+		position: relative;
+	}
+}
+
+@media (min-width: 1024px){
+	.products-swiper-container .swiper-slide {
+		max-width: 270px;
+		margin-right: 20px;
+	}
+}

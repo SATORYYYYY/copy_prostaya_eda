@@ -1,0 +1,58 @@
+.b-f__item {
+    max-width: 280px;
+}
+
+.b-f__item a {
+    font-size: 16px;
+    font-weight: 700;
+    color: black;
+}
+
+@media  (max-width: 1400px) {
+    .b-f__item a {
+        font-size: 10px;
+    }
+    .b-f__item {
+        max-width: 175px;
+    }
+}
+
+ @media  (max-width: 1023px) {
+    .b-f__item a {
+        font-size: 14px;
+    }
+    .b-f__inside {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .b-f__menu {
+        order:0;
+    }
+    .b-f__item {
+        order:1;
+        max-width: 45%;
+        position: relative;
+        top: -11px;
+    }
+    .b-menu {
+        padding-top: 20px;
+        padding-bottom: 0;
+    }
+    .b-f {
+        padding-bottom: 0;
+    }
+}
+
+@media  (max-width: 360px) {
+    .b-f__item {
+        max-width: 100%;
+    }
+    .b-f__item._interfax {
+        margin-bottom: 14px;
+    }
+}
+
+.b24-widget-button-icon-animation svg {
+    height: auto;
+    width: auto;
+}

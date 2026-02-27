@@ -1,0 +1,9 @@
+@media all {
+	.modal-cmp-content-wrapper {
+		text-align: center;
+	}
+
+	.modal_popup_description {
+		font-size: 16px;
+	}
+}

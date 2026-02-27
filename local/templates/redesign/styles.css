@@ -1,0 +1,190 @@
+#gdpr-cookie-message button {
+	border-radius: 30px;
+	width: 158px;
+	height: 40px;
+	margin-left: auto;
+	margin-right: auto;
+	border: none;
+	color: #ffffff;
+	background: #7ABC2F;
+	font-size: 16px;
+	font-family: Akrobat, san-serif;
+}
+
+#gdpr-cookie-message button:hover {
+	background: #87cd37;
+	transition: all 0.1s ease-in;
+	color: #ffffff;
+}
+
+#gdpr-cookie-message a {
+	color: #000;
+	text-decoration: underline;
+	font-size: 18px;
+	padding-bottom: unset;
+	border-bottom: none;
+	transition: none;
+}
+
+#gdpr-cookie-message a:hover{
+	color: #000;
+	text-decoration: none;
+}
+
+.blockTitle {
+	margin-bottom: 50px;
+	color: #4A8705;
+}
+
+.list {
+	list-style: none;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+.list li {
+	font-size: 20px;
+	padding-left: 20px;
+	position: relative;
+	color: #3D3C3A;
+}
+
+.list li:before {
+	position: absolute;
+	left: 0;
+	top: 10px;
+	content: '';
+	width: 11px;
+	height: 11px;
+	background: url('app/assets/dist/img/decor_circle.svg') center/11px no-repeat;
+}
+
+.title {
+	font-weight: 600;
+	font-size: 30px;
+	margin-bottom: 20px;
+	margin-top: 30px;
+	color: #371F0B;
+}
+
+.h3_Sunday {
+	font-family: Sunday, serif;
+}
+
+.h3_Akrobat {
+	font-family: Akrobat, san-serif;
+}
+
+.h5_Sunday {
+	font-family: Sunday, serif;
+}
+
+.h5_Akrobat {
+	font-family: Akrobat, san-serif;
+}
+
+.slider_about {
+	font-size: 20px;
+	line-height: 1.2;
+	margin-top: 30px;
+}
+
+.slider_note {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 5px;
+	text-align: center;
+	padding-left: 50px;
+	padding-right: 50px;
+	font-size: 9px;
+	line-height: 0.9;
+}
+
+h2.h-seo,
+h3.h-seo,
+.h-seo {
+	color: inherit;
+	font-weight: bold;
+	font-size: inherit;
+	text-transform: inherit;
+	font-family: inherit;
+}
+
+@media (max-width: 1024px) {
+	.blockTitle {
+		margin-bottom: 30px;
+	}
+
+	.li {
+		font-size: 16px;
+		line-height: 1.5;
+	}
+
+	li:before {
+		top: 7px;
+	}
+
+	.title {
+		font-size: 16px;
+		padding-bottom: 15px;
+		padding-top: 20px;
+	}
+
+	.slider_about {
+		font-size: 18px;
+		margin-top: 10px;
+	}
+}
+
+@media (max-width: 768px) {
+	.slider_about {
+		line-height: 1.1;
+	}
+
+	.slider_note {
+		font-size: 7px;
+	}
+}
+
+@media (max-width: 560px) {
+	.slider_about {
+		font-size: 16px;
+		line-height: 1;
+	}
+}
+
+@media (max-width: 480px) {
+	#gdpr-cookie-message p {
+		font-size: 12px;
+	}
+
+	#gdpr-cookie-message a {
+		font-size: 12px;
+	}
+}
+
+.b-docs .b-docs__inside_text ul li {
+    list-style: disc;
+    list-style-position: inside;
+}
+.b-docs .b-docs__inside_text table th  {
+    text-align: left;
+    border: 1px solid;
+    padding: 5px;
+}
+.b-docs .b-docs__inside_text table td  {
+    text-align: left;
+    border: 1px solid;
+    padding: 10px;
+}
+.b-docs .b-docs__inside_text table ul li  {
+    text-align: left;
+}
+.b-docs .b-docs__inside_text img {
+    margin-bottom: 10px;
+}
+.b-docs .b-docs__inside_text .table-wrapper {
+	overflow: auto;
+}

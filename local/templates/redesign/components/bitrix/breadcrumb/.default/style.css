@@ -1,0 +1,35 @@
+/*.bx-breadcrumb {*/
+/*    padding: 15px 0;*/
+/*}*/
+/*.bx-breadcrumb i {*/
+/*    color: #989ca2;*/
+/*    line-height: 20px;*/
+/*    font-size: 24px;*/
+/*    vertical-align: text-bottom;*/
+/*    margin-right: 10px;*/
+/*    font-weight: 900;*/
+/*}*/
+/*.bx-breadcrumb .bx-breadcrumb-item {*/
+/*    float: left;*/
+/*    margin-bottom: 0;*/
+/*    white-space: nowrap;*/
+/*    line-height: 25px;*/
+/*    vertical-align: middle;*/
+/*    margin-right: 15px;*/
+/*}*/
+/*.bx-breadcrumb .bx-breadcrumb-item span {*/
+/*    font-family: "Open Sans", Arial, "Helvetica Neue", Helvetica, sans-serif;*/
+/*    font-size: 13px;*/
+/*    white-space: normal;*/
+/*}*/
+/*.bx-breadcrumb .bx-breadcrumb-item > span {*/
+/*    color: #6e727c;*/
+/*}*/
+/*.bx-breadcrumb .bx-breadcrumb-item a {*/
+/*    border-bottom: none;*/
+/*    color: #9a9aa3;*/
+/*    text-decoration: underline;*/
+/*}*/
+/*.bx-breadcrumb .bx-breadcrumb-item a:hover {*/
+/*    text-decoration: none;*/
+/*}*/

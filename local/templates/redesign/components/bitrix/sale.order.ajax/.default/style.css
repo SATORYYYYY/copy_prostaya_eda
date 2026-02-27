@@ -1,0 +1,32 @@
+.b-order__agreementRow input[type=checkbox]~span {
+    position: relative;
+     left: 0;
+}
+.form-row .help-label {
+    position: relative;
+    top: 100%;
+    padding-top: 3px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1;
+    --tw-text-opacity: 1;
+    color: rgb(218 57 44);
+    padding-left: 37px;
+}
+.b-form .form-group.form-field_AGREEMENT {
+    margin-bottom: 5px;
+}
+.b-order__agreementRow {
+   color: black;
+}
+
+.b-order__agreementRow .form-checkbox__text a,
+.b-order__agreementRow .help-label a {
+    text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+    .form-row .help-label {
+        padding-left: 32px;
+    }
+}

@@ -1,0 +1,41 @@
+a.b_agreement-link {
+	text-decoration: underline;
+}
+a.b_agreement-link:hover {
+	text-decoration: none;
+}
+
+.b-form_lk .form-group.form-field_AGREEMENT {
+	margin-bottom: 54px !important;
+}
+
+.help-label {
+	margin-left: 37px;
+}
+
+@media (max-width: 1024px) {
+	.b-form_lk .form-group.form-field_AGREEMENT {
+		margin-bottom: 54px !important;
+	}
+	.help-label {
+		margin-left: 32px;
+	}
+}
+
+@media (max-width: 768px) {
+	.b-form_lk .form-group.form-field_AGREEMENT {
+		margin-bottom: 66px !important;
+	}
+}
+
+@media (max-width: 480px) {
+	.b-form_lk .form-group.form-field_AGREEMENT {
+		margin-bottom: 58px !important;
+	}
+}
+
+@media (max-width: 352px) {
+	.b-form_lk .form-group.form-field_AGREEMENT {
+		margin-bottom: 72px !important;
+	}
+}

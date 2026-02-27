@@ -1,0 +1,9 @@
+.catalog-menu-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+a.catalog-menu-link {
+    display: flex;
+    flex-direction: column;
+}
